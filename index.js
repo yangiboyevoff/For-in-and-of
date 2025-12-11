@@ -17,10 +17,7 @@
 //     model:"Camry",
 //     year:2022
 // }
-// let keys=[]
-// for(let i in car){
-//     keys.push(i)
-// }
+
 // console.log(keys)
 // let keys1=[]
 // for(let i in car){
